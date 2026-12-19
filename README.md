@@ -113,4 +113,4 @@ tests/            unit and end to end tests
 
 ## Author
 
-**Jeddidah Mutore Jephtah**, software engineer, Zimbabwe. [github.com/jephtahmutore](https://github.com/jephtahmutore)
+**Jeddidah Jephtah Mutore**, software engineer, Zimbabwe. [github.com/jephtahmutore](https://github.com/jephtahmutore)
